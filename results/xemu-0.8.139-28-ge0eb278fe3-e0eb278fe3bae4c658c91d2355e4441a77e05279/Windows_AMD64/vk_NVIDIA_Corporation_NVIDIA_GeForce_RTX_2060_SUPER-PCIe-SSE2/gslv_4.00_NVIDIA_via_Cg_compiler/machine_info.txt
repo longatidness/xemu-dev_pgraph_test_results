@@ -1,0 +1,11 @@
+xemu_version: 0.8.139-28-ge0eb278fe3
+xemu_commit: e0eb278fe3bae4c658c91d2355e4441a77e05279
+xemu_date: Mon Nov 30 01:27:56 UTC 2026
+nvapi: Saved settings
+CPU: AMD Ryzen 7 5800X3D 8-Core Processor           
+OS_Version:  22H2
+GL_VENDOR: NVIDIA Corporation
+GL_RENDERER: NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE2
+GL_VERSION: 4.0.0 NVIDIA 617.42
+GL_SHADING_LANGUAGE_VERSION: 4.00 NVIDIA via Cg compiler
+GL geometry shader winding: 0, 0, 0, 0
