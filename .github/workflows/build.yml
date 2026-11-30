@@ -14,6 +14,11 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.head_ref || github.run_id }}
   cancel-in-progress: ${{ startsWith(github.ref, 'refs/pull/') }}
 
+env:
+  # Owner of the xemu-nxdk_pgraph_tests_results repository used as the xemu baseline. longatidness holds a
+  # same-machine run of unmodified master; abaire's has no RTX 2060 SUPER results.
+  BASELINE_OWNER: longatidness
+
 jobs:
   GetOutputPaths:
     name: Determine the path into which results for this branch will be written.
