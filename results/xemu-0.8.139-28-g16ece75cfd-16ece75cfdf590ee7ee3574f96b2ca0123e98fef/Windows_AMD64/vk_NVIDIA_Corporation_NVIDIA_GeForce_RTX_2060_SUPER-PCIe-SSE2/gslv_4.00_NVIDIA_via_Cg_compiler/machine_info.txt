@@ -1,0 +1,13 @@
+xemu_version: 0.8.139-28-g16ece75cfd
+xemu_commit: 16ece75cfdf590ee7ee3574f96b2ca0123e98fef
+xemu_date: Mon Nov 30 07:18:06 UTC 2026
+nvapi: Saved settings
+CPU: AMD Ryzen 7 5800X3D 8-Core Processor           
+OS_Version:  22H2
+GL_VENDOR: NVIDIA Corporation
+GL_RENDERER: NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE2
+GL_VERSION: 4.0.0 NVIDIA 617.42
+GL_SHADING_LANGUAGE_VERSION: 4.00 NVIDIA via Cg compiler
+GL geometry shader winding: 0, 0, 0, 0
+Selected physical device: NVIDIA GeForce RTX 2060 SUPER
+- VK_RENDERER (added by hand: run with --use-vulkan; the Windows runner does not record the Vulkan device lines)
