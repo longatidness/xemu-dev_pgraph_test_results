@@ -107,7 +107,7 @@ def score_candidate(
 
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN")
-    owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "abaire")
+    owner = os.environ.get("BASELINE_OWNER", "abaire")
     repo = "xemu-nxdk_pgraph_tests_results"
     repo_url = (
         f"https://x-access-token:{token}@github.com/{owner}/{repo}.git"
